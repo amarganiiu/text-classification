@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.venv/
+venv/
+.env
+.env.*
+.envrc
+
+# Data / models / reports
+data/raw/
+data/external/
+models/*.joblib
+reports/*.png
+reports/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
